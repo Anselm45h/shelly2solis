@@ -1,0 +1,6 @@
+.pio/
+.vscode/
+include/config.h
+bus_log.csv
+*.csv
+__pycache__/
